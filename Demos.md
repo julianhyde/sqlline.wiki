@@ -6,6 +6,9 @@ There is a set of demos with sqlline
 [<img src="https://asciinema.org/a/256835.png" alt="Ansiconsole output format" height="50" width="100"/>](https://asciinema.org/a/256835?speed=2.5&theme=solarized-dark&cols=100&rows=18)
 3. Line numbers and editing of a query exceeding screen size: <br/>
 [<img src="https://asciinema.org/a/257103.png" alt="Line numbers and editing of a query exceeding screen size" height="50" width="100"/>](https://asciinema.org/a/257103?speed=2.5)
+4. SQLLine in Emacs:<br/>
+[<img src="https://asciinema.org/a/33aghaiYU0RhQ8kRolmgKADHq.png" alt="SQLLine in Emacs" height="50" width="100"/>](https://asciinema.org/a/33aghaiYU0RhQ8kRolmgKADHq?speed=2&autoplay=1)
+
 ### Since sqlline 1.7.0
 1. Advanced prompt customization. Usage JavaScript to set prompt: <br/>
 [<img src="https://asciinema.org/a/EGUcLB1y4RBBdf1rxKsErmOoM.png" alt="Advanced prompt customization. Usage JavaScript to set prompt" height="50" width="100"/>](https://asciinema.org/a/EGUcLB1y4RBBdf1rxKsErmOoM?speed=2.5&theme=solarized-dark&cols=78&rows=18)
