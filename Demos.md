@@ -1,4 +1,12 @@
 There is a set of demos with sqlline
+### Since sqlline 1.10.0
+1. Autocompletion for `!go` command: <br/>
+[<img src="https://asciinema.org/a/275663.png" alt="Autocompletion for !go command" height="50" width="100"/>](https://asciinema.org/a/275663?speed=2.0&cols=120&rows=28)
+2. `!resize` command and autoResize property: <br/>
+[<img src="https://asciinema.org/a/278282.png" alt="!resize command and autoResize property" height="50" width="100"/>](https://asciinema.org/a/278282?speed=3.0&columns=130&lines=30)
+3. Table styles for table output format: <br/>
+[<img src="https://asciinema.org/a/369640.png" alt="Table styles for table output format" height="50" width="100"/>](https://asciinema.org/a/369640?speed=2.0&t=9.0&columns=130&lines=30)
+
 ### Since sqlline 1.9.0
 1. Show help description for completion candidates: <br/>
 [<img src="https://asciinema.org/a/251412.png" alt="Show help description for completion candidates" height="50" width="100"/>](https://asciinema.org/a/251412?speed=2.5)
