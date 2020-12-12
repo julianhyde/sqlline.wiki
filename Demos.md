@@ -6,6 +6,10 @@ There is a set of demos with sqlline
 [<img src="https://asciinema.org/a/278282.png" alt="!resize command and autoResize property" height="50" width="100"/>](https://asciinema.org/a/278282?speed=3.0&columns=130&lines=30)
 3. Table styles for table output format: <br/>
 [<img src="https://asciinema.org/a/369640.png" alt="Table styles for table output format" height="50" width="100"/>](https://asciinema.org/a/369640?speed=2.0&t=9.0&columns=130&lines=30)
+4. PL/SQL support: <br/>
+[<img src="https://asciinema.org/a/369711.png" alt="PL/SQL support" height="50" width="100"/>](https://asciinema.org/a/369711?speed=4.0&t=9.0&columns=130&lines=30)
+4. PgSQL support: <br/>
+[<img src="https://asciinema.org/a/369714.png" alt="PgSQL support" height="50" width="100"/>](https://asciinema.org/a/369714?speed=3.0&t=10.0&t=9.0&columns=130&lines=30)
 
 ### Since sqlline 1.9.0
 1. Show help description for completion candidates: <br/>
